@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "936573626386",
+    "firebase_url": "https://tfg-careers-default-rtdb.firebaseio.com",
+    "project_id": "tfg-careers",
+    "storage_bucket": "tfg-careers.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:936573626386:android:4f570eb189f04025bb10cb",
+        "android_client_info": {
+          "package_name": "com.example.tfg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALmJ5ZiDmTKJN5ZUQTULE5xfRczMZxAgo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
